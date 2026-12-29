@@ -1,2 +1,3 @@
-Task 2: Data File Parser Package and CLI
-# devamalai-klparse
+# Task 2: Data File Parser Package and CLI
+
+Put `task2.py` next to the `exports` folder and start it with `python task2.py`. The program uses one loop to read all 32 export files and prints the number of lines in each one. It checks every bag line, which is a line starting with `R|`. The first rule is that the line has exactly 9 parts. The second is that its checksum matches the rest of the line, and the third is that the weight is a number. It saves passing lines to `good_lines.csv` and failing lines, with the reason, to `broken_lines.csv`. It found 1784 good lines and 15 broken lines: 12 wrong checksums, 2 with the wrong number of parts and 1 weight that is not a number. "Good" means a line passed these three rules, not every rule in the format specification.
